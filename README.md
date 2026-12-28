@@ -38,7 +38,7 @@ The full write-up is in [report/validation_report.md](report/validation_report.m
 - [x] Validation report
 
 ## Tools
-PostgreSQL (pgAdmin), Python (pandas, scikit-learn, LightGBM, SHAP, SQLAlchemy), Jupyter.
+PostgreSQL (pgAdmin), Python (pandas, scikit-learn, LightGBM, SHAP, SQLAlchemy), Power BI (Power Query, DAX), Jupyter.
 
 ## Data
 The data comes from the Kaggle competition "Give Me Some Credit". The CSV files are not
