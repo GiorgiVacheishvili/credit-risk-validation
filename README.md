@@ -25,6 +25,7 @@ The full write-up is in [report/validation_report.md](report/validation_report.m
 | [sql/](sql/) | Data quality checks, segment analysis and the cleaned views in PostgreSQL |
 | [notebooks/](notebooks/) | Logistic regression, LightGBM, PSI stability check and SHAP explanations |
 | [report/](report/) | The validation report and the detailed working notes (findings 1–15) |
+| [powerbi/](powerbi/) | Four-page Power BI report: overview, segments, model comparison and stability |
 
 ## Progress
 - [x] Data quality checks
